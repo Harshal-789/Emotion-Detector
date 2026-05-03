@@ -1,0 +1,12 @@
+torch
+datasets
+scikit-learn
+pandas
+numpy
+matplotlib
+tqdm
+nltk
+seaborn
+Flask
+Flask-CORS
+gunicorn
